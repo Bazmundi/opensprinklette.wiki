@@ -1,6 +1,6 @@
 You can use the following yaml definition to build as ESPHome version for Opensprinklette quad.
 
-`
+```
 esphome:
   name: sprinkler
   platform: ESP8266
@@ -54,4 +54,4 @@ switch:
     id: zone_4
 
 
-`
+```
