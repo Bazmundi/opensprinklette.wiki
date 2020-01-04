@@ -14,8 +14,8 @@ wifi:
     static_ip: 192.168.0.101
     gateway: 192.168.0.1
     subnet: 255.255.255.0
-    dns1: 61.9.226.33
-    dns2: 61.9.226.1
+    dns1: <your dns 1>
+    dns2: <your dns 2>
 
   # Enable fallback hotspot (captive portal) in case wifi connection fails
   ap:
