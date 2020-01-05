@@ -83,7 +83,7 @@ switch:
     pin: GPIO16
     id: zone_1
 ```
-What is not here is config for:
+What is not here is in this example, and is therefore an exercise for the reader, is config for:
 1. The I2C port.
 2. The SPI port.
 3. Any of the other available pins.
