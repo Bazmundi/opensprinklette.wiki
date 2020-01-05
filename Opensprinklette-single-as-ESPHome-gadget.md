@@ -1,3 +1,5 @@
+[Starting with the single board](https://organicmonkeymotion.wordpress.com/2020/01/03/final-opensprinklette-designs-for-now/).
+
 If you don't wan't to use my firmware then ESPHome sprinkler.yaml file below will allow control of relays from home-assistant.  This version is for when you use Version 1 of the Wemos D1 mini relay shield.
 
 ```
