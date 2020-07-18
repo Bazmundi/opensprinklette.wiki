@@ -1,1 +1,1 @@
-[Dropping ESPHome for critical applications.](https://organicmonkeymotion.wordpress.com/2020/05/02/haesphome-no-good-for-critical-systems/).
+[Dropping ESPHome for critical applications.](https://organicmonkeymotion.wordpress.com/2020/05/02/haesphome-no-good-for-critical-systems/)
